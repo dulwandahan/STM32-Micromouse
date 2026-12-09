@@ -25,11 +25,16 @@ The final laser-cut prototype successfully solved a complete maze and participat
 
 ## Final prototype
 
-<p align="center"><img src="assets/photos/final-prototype/final-prototype-01.webp" width="46%" alt="Assembled Micromouse prototype"><img src="assets/photos/final-prototype/final-prototype-03.webp" width="46%" alt="Final prototype sensor and chassis detail"></p>
+<p align="center">
+  <img src="assets/photos/development/final-prototype-01.webp" width="46%" alt="Final Micromouse prototype — view 1">
+  <img src="assets/photos/development/final-prototype-02.webp" width="46%" alt="Final Micromouse prototype — view 2">
+</p>
+<p align="center">
+  <img src="assets/photos/development/final-prototype-03.webp" width="46%" alt="Final Micromouse prototype — view 3">
+  <img src="assets/photos/development/final-prototype-04.webp" width="46%" alt="Final Micromouse prototype — view 4">
+</p>
 
 The final assembly uses a two-level plastic chassis, brass spacers, an upper battery platform and modular electronics on the lower deck. These are original photographs of the assembled robot.
-
-[Additional view 1](assets/photos/final-prototype/final-prototype-02.webp) · [Additional view 2](assets/photos/final-prototype/final-prototype-04.webp)
 
 ## Hardware
 
